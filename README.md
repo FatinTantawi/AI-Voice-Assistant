@@ -79,7 +79,7 @@ After running the program:
 Watch the project demo here:
 
 **Google Drive:**  
-[PASTE_YOUR_VIDEO_LINK_HERE](https://drive.google.com/file/d/1FWJJ2epI4oon5aC3qbV3RtqWXP5901Xb/view?usp=sharing)
+(https://drive.google.com/file/d/1FWJJ2epI4oon5aC3qbV3RtqWXP5901Xb/view?usp=sharing)
 
 ## Example
 
